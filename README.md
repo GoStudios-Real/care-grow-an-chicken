@@ -25,3 +25,11 @@ A 3D virtual pet game by **GoStudios**. Raise, care for, and grow your own chick
 
 ## License
 All rights reserved © 2026 GoStudios
+
+
+---
+
+## OpenCode
+
+This repository is maintained with [OpenCode](https://opencode.ai).
+Hub: https://gostudios-real.github.io/
